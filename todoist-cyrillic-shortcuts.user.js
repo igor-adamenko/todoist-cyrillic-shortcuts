@@ -4,6 +4,7 @@
 // @version      1.0
 // @description  It enables shortcuts `Ctrl+Й` & `Й`.
 // @author       Igor Adamenko (igoradamenko.com)
+// @downloadURL	 https://raw.githubusercontent.com/igoradamenko/todoist-cyrillic-shortcuts/master/todoist-cyrillic-shortcuts.user.js
 // @include 	 http*://*todoist.com/app*
 // ==/UserScript==
 
