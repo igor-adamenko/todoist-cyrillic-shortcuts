@@ -11,9 +11,9 @@
 document.onkeydown = function(e) {
 	e = e || window.event;
 	
-	var	activeElement = document.activeElement;
+	var activeElement = document.activeElement;
 
-	var isInput = 	activeElement.getAttribute('contenteditable') == 'true'
+	var isInput = activeElement.getAttribute('contenteditable') == 'true'
 					|| activeElement.tagName == 'INPUT'
 					|| activeElement.tagName == 'TEXTAREA';
 
